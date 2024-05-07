@@ -1,0 +1,1 @@
+GitLab Inc. is an ) company that operates GitLab, a [DevOps] software package that can develop, secure, and operate software.source software] project was created by [Ukrainian developer Dmytro Zaporozhets and Dutch developer Sytse Sijbrandij
